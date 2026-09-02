@@ -13,58 +13,194 @@
     :root{--gold:#F5C800;--bg:#0D0D0D;--bg2:#161616;--text:#F0F0F0;--muted:#888}
     body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
     nav{background:var(--bg2);border-bottom:1px solid rgba(245,200,0,.12);padding:16px 24px;display:flex;align-items:center;gap:12px}
-    nav a{color:var(--gold);text-decoration:none;font-weight:700;font-size:1.1rem;display:flex;align-items:center;gap:10px}
+    nav a.brand{color:var(--gold);text-decoration:none;font-weight:700;font-size:1.1rem;display:flex;align-items:center;gap:10px}
     nav img{width:34px;height:34px;border-radius:8px}
     .content{max-width:800px;margin:0 auto;padding:60px 24px}
     h1{font-size:2rem;font-weight:900;color:var(--gold);margin-bottom:8px}
-    .date{color:var(--muted);font-size:.88rem;margin-bottom:40px}
+    .date{color:var(--muted);font-size:.88rem;margin-bottom:24px}
     h2{font-size:1.2rem;font-weight:700;color:var(--gold);margin:32px 0 12px}
+    h3{font-size:1rem;font-weight:700;color:var(--text);margin:20px 0 8px}
     p{color:#ccc;margin-bottom:14px}
-    ul{color:#ccc;padding-right:24px;margin-bottom:14px}
+    ul{color:#ccc;padding-inline-start:24px;margin-bottom:14px}
     li{margin-bottom:6px}
+    a{color:var(--gold)}
+    table{width:100%;border-collapse:collapse;margin-bottom:18px;font-size:.9rem}
+    th,td{border:1px solid rgba(255,255,255,.12);padding:10px 12px;text-align:start;color:#ccc;vertical-align:top}
+    th{background:var(--bg2);color:var(--text);font-weight:700}
+    .tablewrap{overflow-x:auto;margin-bottom:18px}
+    .jump{background:var(--bg2);border:1px solid rgba(245,200,0,.25);border-radius:10px;padding:14px 18px;margin-bottom:36px;font-size:.92rem}
+    .jump a{font-weight:700}
+    .region{background:var(--bg2);border:1px solid rgba(245,200,0,.25);border-radius:12px;padding:28px 24px;margin-top:48px}
+    .region h2{margin-top:0}
+    .ltr{direction:ltr;text-align:left}
+    .ltr ul{padding-inline-start:22px}
+    .fill{background:rgba(245,200,0,.16);color:var(--gold);border-bottom:1px dashed var(--gold);padding:0 4px;font-weight:700}
     footer{text-align:center;padding:24px;color:var(--muted);font-size:.82rem;border-top:1px solid rgba(255,255,255,.06);margin-top:60px}
   </style>
 </head>
 <body>
   <nav>
-    <a href="index.html">
+    <a class="brand" href="index.html">
       <img src="assets/icon.png" alt="GoldMasr" />
       GoldMasr
     </a>
   </nav>
   <div class="content">
     <h1>سياسة الخصوصية</h1>
-    <div class="date">آخر تحديث: فبراير 2025</div>
+    <div class="date">آخر تحديث: سبتمبر 2026</div>
 
-    <p>نحن في Labyrinth Code Ltd نحترم خصوصيتك ونلتزم بحماية بياناتك الشخصية. توضح هذه السياسة كيفية تعاملنا مع المعلومات عند استخدامك لتطبيق GoldMasr.</p>
+    <div class="jump ltr" lang="en" dir="ltr">
+      🇪🇺 <strong>Residents of the EEA, UK and Switzerland:</strong>
+      this policy applies to you in full, and
+      <a href="#eea">additional information and your rights under the GDPR are set out in English below</a>.
+    </div>
 
-    <h2>المعلومات التي نجمعها</h2>
-    <p>لا يجمع تطبيق GoldMasr أي معلومات شخصية تُعرّفك بشكل مباشر. يعمل التطبيق محلياً على جهازك ولا يتطلب تسجيل دخول أو حساب.</p>
-    <p>قد يجمع التطبيق البيانات التالية بشكل مجهول:</p>
+    <p>نحن في <strong>Labyrinth Code Ltd</strong> («نحن» أو «الشركة») نحترم خصوصيتك ونلتزم بحماية بياناتك. توضح هذه السياسة البيانات التي يعالجها تطبيق <strong>GoldMasr</strong>، وكيف نستخدمها، ومع من نشاركها، وما هي حقوقك.</p>
+    <p>الشركة هي المتحكم في البيانات (Data Controller) فيما يتعلق بالمعالجة الموضحة أدناه.</p>
     <ul>
-      <li>إعدادات التنبيهات المحفوظة محلياً على جهازك فقط</li>
-      <li>بيانات الاستخدام المجهولة عبر Google AdMob (الإعلانات)</li>
-      <li>بيانات الأعطال عبر Firebase Crashlytics (إن وُجدت)</li>
+      <li>الجهة المسؤولة: Labyrinth Code Ltd</li>
+      <li>العنوان: الإسكندرية، جمهورية مصر العربية</li>
+      <li>البريد الإلكتروني: <a href="mailto:support@labyrinthcode.com">support@labyrinthcode.com</a></li>
     </ul>
 
-    <h2>الإعلانات</h2>
-    <p>يستخدم التطبيق Google AdMob لعرض الإعلانات. قد تستخدم Google معرّف إعلان جهازك لتقديم إعلانات مخصصة. يمكنك إيقاف الإعلانات المخصصة من إعدادات جهازك.</p>
-    <p>لمزيد من المعلومات، راجع <a href="https://policies.google.com/privacy" target="_blank" style="color:var(--gold)">سياسة خصوصية Google</a>.</p>
+    <h2>١. البيانات التي نعالجها</h2>
+    <p>لا يتطلب تطبيق GoldMasr إنشاء حساب أو تسجيل دخول، ولا نطلب منك اسمك أو بريدك الإلكتروني أو رقم هاتفك. ومع ذلك، فإن التطبيق يستخدم خدمات من Google تعالج بيانات معيّنة عن جهازك.</p>
+    <p><strong>من المهم توضيح ما يلي:</strong> معرّف الإعلان الخاص بجهازك (Advertising ID) يُعتبر بيانات شخصية بموجب اللائحة الأوروبية العامة لحماية البيانات (GDPR)، حتى لو لم يكن مرتبطاً باسمك. لذلك لا نصف التطبيق بأنه «لا يجمع أي بيانات شخصية».</p>
 
-    <h2>أسعار الذهب والعملات</h2>
-    <p>يعرض التطبيق أسعار الذهب والعملات من مصادر خارجية موثوقة. هذه البيانات للاسترشاد فقط ولا تُعدّ نصيحة استثمارية.</p>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr><th>نوع البيانات</th><th>الغرض</th><th>الجهة المعالِجة</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>إعدادات التطبيق والتنبيهات</td>
+            <td>حفظ تفضيلاتك</td>
+            <td>تُخزَّن محلياً على جهازك فقط ولا تصل إلينا</td>
+          </tr>
+          <tr>
+            <td>معرّف الإعلان، عنوان IP، نوع الجهاز، بيانات التفاعل مع الإعلان</td>
+            <td>عرض الإعلانات وقياس أدائها ومنع الاحتيال</td>
+            <td>Google AdMob / AdSense</td>
+          </tr>
+          <tr>
+            <td>تقارير الأعطال، إصدار نظام التشغيل، طراز الجهاز، سجل الأحداث قبل العطل</td>
+            <td>اكتشاف الأخطاء وتحسين استقرار التطبيق</td>
+            <td>Google Firebase Crashlytics</td>
+          </tr>
+          <tr>
+            <td>طلبات أسعار الذهب والعملات (تتضمن عنوان IP)</td>
+            <td>جلب الأسعار المعروضة داخل التطبيق</td>
+            <td>مزوّدو بيانات الأسعار الخارجيون</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h2>مشاركة البيانات مع أطراف ثالثة</h2>
-    <p>لا نبيع أو نشارك أي بيانات شخصية مع أطراف ثالثة خارج نطاق الخدمات المذكورة أعلاه (AdMob، APIs الأسعار).</p>
+    <h2>٢. الإعلانات ومعرّف الإعلان</h2>
+    <p>يستخدم التطبيق Google AdMob لعرض الإعلانات. قد تستخدم Google معرّف الإعلان الخاص بجهازك لعرض إعلانات مخصصة وقياس فعاليتها.</p>
+    <p>يمكنك في أي وقت:</p>
+    <ul>
+      <li>إيقاف الإعلانات المخصصة من إعدادات جهازك (Android: الإعدادات ← Google ← الإعلانات — iOS: الإعدادات ← الخصوصية ← التتبّع).</li>
+      <li>إعادة تعيين معرّف الإعلان أو حذفه بالكامل من الإعدادات نفسها.</li>
+    </ul>
+    <p>لمزيد من التفاصيل، راجع <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">سياسة خصوصية Google</a> و<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">كيفية استخدام Google للبيانات</a>.</p>
 
-    <h2>حقوق المستخدم</h2>
-    <p>نظراً لأن التطبيق لا يجمع بيانات شخصية قابلة للتعريف، لا توجد بيانات لحذفها أو تصديرها. يمكنك في أي وقت حذف التطبيق وستُحذف جميع البيانات المحلية تلقائياً.</p>
+    <h2>٣. تقارير الأعطال</h2>
+    <p>نستخدم Firebase Crashlytics لتلقّي تقارير تلقائية عند حدوث خلل في التطبيق. تساعدنا هذه التقارير على إصلاح المشكلات، ولا تحتوي على محتوى شخصي تكتبه أنت. تحتفظ Google بتقارير الأعطال لمدة ٩٠ يوماً وفق الإعداد الافتراضي للخدمة.</p>
 
-    <h2>تواصل معنا</h2>
-    <p>لأي استفسار بشأن الخصوصية، تواصل معنا عبر: <a href="mailto:support@labyrinthcode.com" style="color:var(--gold)">support@labyrinthcode.com</a></p>
+    <h2>٤. أسعار الذهب والعملات</h2>
+    <p>يعرض التطبيق أسعار الذهب والفضة والعملات من مصادر خارجية. هذه الأسعار للاسترشاد فقط، وقد تختلف عن أسعار السوق الفعلية، <strong>ولا تُعدّ نصيحة استثمارية أو مالية</strong>. أي قرار شراء أو بيع تتخذه على مسؤوليتك وحدك.</p>
+
+    <h2>٥. مشاركة البيانات</h2>
+    <p><strong>نحن لا نبيع بياناتك.</strong> تقتصر المشاركة على مقدّمي الخدمات المذكورين في الجدول أعلاه (Google AdMob، Firebase، مزوّدو الأسعار)، وكل منهم يعالج البيانات وفق سياساته الخاصة.</p>
+    <p>قد نُفصح عن البيانات إذا كان ذلك مطلوباً قانوناً، أو لحماية حقوقنا أو سلامة المستخدمين.</p>
+
+    <h2>٦. نقل البيانات دولياً</h2>
+    <p>مقدّمو الخدمات المذكورون شركات عالمية، وقد تُعالَج البيانات على خوادم خارج بلدك، بما في ذلك الولايات المتحدة. تعتمد Google آليات نقل معتمدة مثل البنود التعاقدية القياسية (Standard Contractual Clauses) للنقل خارج المنطقة الاقتصادية الأوروبية والمملكة المتحدة.</p>
+    <p>الشركة نفسها مقرّها الإسكندرية بجمهورية مصر العربية، ومن هناك نطّلع على التقارير الإجمالية التي توفّرها لنا خدمات Google.</p>
+
+    <h2>٧. مدة الاحتفاظ</h2>
+    <ul>
+      <li>الإعدادات المحلية: تبقى على جهازك حتى تحذف التطبيق.</li>
+      <li>تقارير الأعطال: ٩٠ يوماً (الإعداد الافتراضي لـ Crashlytics).</li>
+      <li>بيانات الإعلانات: وفق سياسات الاحتفاظ الخاصة بـ Google.</li>
+    </ul>
+
+    <h2>٨. الأطفال</h2>
+    <p>التطبيق غير موجَّه للأطفال دون سن ١٦ عاماً، ولا نجمع عن قصد بيانات منهم. إذا اعتقدت أن طفلاً قدّم بيانات إلينا، راسلنا وسنتخذ الإجراء اللازم.</p>
+
+    <h2>٩. حقوقك</h2>
+    <p>لديك الحق في طلب الاطلاع على بياناتك أو تصحيحها أو حذفها، والاعتراض على معالجتها. كما يمكنك إيقاف الإعلانات المخصصة في أي وقت من إعدادات جهازك كما هو موضح في القسم الثاني أعلاه. لممارسة أي من هذه الحقوق، راسلنا على <a href="mailto:support@labyrinthcode.com">support@labyrinthcode.com</a>.</p>
+    <p>يمكنك أيضاً حذف التطبيق في أي وقت، وستُحذف جميع البيانات المخزّنة محلياً على جهازك تلقائياً.</p>
+    <p>إذا كنت مقيماً في المنطقة الاقتصادية الأوروبية أو المملكة المتحدة أو سويسرا، فلديك حقوق إضافية موضحة <a href="#eea">في القسم أدناه</a>.</p>
+
+    <h2>١٠. تغييرات على هذه السياسة</h2>
+    <p>قد نحدّث هذه السياسة من وقت لآخر. سيظهر تاريخ آخر تحديث أعلى الصفحة، وننصحك بمراجعتها دورياً.</p>
+
+    <h2>١١. تواصل معنا</h2>
+    <p>لأي استفسار بشأن الخصوصية: <a href="mailto:support@labyrinthcode.com">support@labyrinthcode.com</a></p>
+
+    <!-- ==================== EEA / UK ANNEX ==================== -->
+    <section class="region ltr" id="eea" lang="en" dir="ltr">
+      <h2>Additional Information for Residents of the EEA, UK and Switzerland</h2>
+      <p>This section supplements the policy above and applies if you are located in the European Economic Area, the United Kingdom, or Switzerland. Where this section conflicts with the policy above, this section prevails.</p>
+
+      <h3>Data Controller</h3>
+      <p>Labyrinth Code Ltd, Alexandria, Egypt. Contact: <a href="mailto:support@labyrinthcode.com">support@labyrinthcode.com</a>.</p>
+      <p>We are established outside the European Economic Area and the United Kingdom. This policy applies to you because GoldMasr is offered to users in those territories, within the meaning of Article 3(2) of the GDPR.</p>
+
+      <h3>Legal Bases for Processing</h3>
+      <div class="tablewrap">
+        <table>
+          <thead>
+            <tr><th>Processing</th><th>Legal basis (GDPR Art. 6)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Advertising and the advertising identifier</td><td>Consent — Art. 6(1)(a). GoldMasr does not currently operate an in-app consent management platform. Personalisation is therefore controlled through your device's advertising settings, described under “Managing Your Advertising Preferences” below.</td></tr>
+            <tr><td>Serving non-personalised advertising</td><td>Legitimate interests — Art. 6(1)(f): funding a free application</td></tr>
+            <tr><td>Crash reporting and stability diagnostics</td><td>Legitimate interests — Art. 6(1)(f): keeping the app secure and functional</td></tr>
+            <tr><td>Retrieving gold and currency prices</td><td>Performance of a contract — Art. 6(1)(b): delivering the service you requested</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Your Rights</h3>
+      <p>Under the GDPR and UK GDPR you have the right to:</p>
+      <ul>
+        <li><strong>Access</strong> — obtain a copy of the personal data we hold about you.</li>
+        <li><strong>Rectification</strong> — have inaccurate data corrected.</li>
+        <li><strong>Erasure</strong> — request deletion of your data ("right to be forgotten").</li>
+        <li><strong>Restriction</strong> — limit how we process your data.</li>
+        <li><strong>Portability</strong> — receive your data in a structured, machine-readable format.</li>
+        <li><strong>Object</strong> — object to processing based on legitimate interests, including profiling for advertising.</li>
+        <li><strong>Withdraw consent</strong> — at any time, without affecting the lawfulness of processing carried out before withdrawal.</li>
+      </ul>
+      <p>To exercise any of these rights, email <a href="mailto:support@labyrinthcode.com">support@labyrinthcode.com</a>. We will respond within one month, as required by Article 12(3).</p>
+
+      <h3>Managing Your Advertising Preferences</h3>
+      <p>GoldMasr does not currently present its own in-app consent prompt. Your advertising preferences are controlled at the level of your device, and those settings apply to GoldMasr:</p>
+      <ul>
+        <li><strong>Android</strong> — Settings → Google → Ads. You can turn off ad personalisation, and reset or delete your advertising ID.</li>
+        <li><strong>iOS</strong> — Settings → Privacy &amp; Security → Tracking. Denying tracking permission prevents the advertising identifier from being shared.</li>
+      </ul>
+      <p>Turning off personalisation does not remove advertising from the app; it means the ads you see are no longer selected on the basis of your advertising identifier.</p>
+      <p>You may also object to advertising processing at any time by emailing <a href="mailto:support@labyrinthcode.com">support@labyrinthcode.com</a>.</p>
+
+      <h3>International Transfers</h3>
+      <p>Our processors (Google Ireland Limited and Google LLC) may transfer data outside the EEA and UK. Such transfers rely on the European Commission's Standard Contractual Clauses, the UK International Data Transfer Addendum, and the EU–US Data Privacy Framework where applicable.</p>
+      <p>In addition, Labyrinth Code Ltd is located in <strong>Egypt</strong>, which is not the subject of an adequacy decision by the European Commission or the UK Government. Where we access data covered by this policy — for example, aggregate crash statistics or advertising reports in our Google dashboards — that access takes place from Egypt.</p>
+
+      <h3>Right to Lodge a Complaint</h3>
+      <p>You have the right to complain to a supervisory authority — in your country of residence, place of work, or where the alleged infringement occurred.</p>
+      <ul>
+        <li><strong>UK:</strong> Information Commissioner's Office (ICO) — <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">ico.org.uk</a></li>
+        <li><strong>EEA:</strong> your national Data Protection Authority — <a href="https://edpb.europa.eu/about-edpb/board/members_en" target="_blank" rel="noopener">list of members</a></li>
+      </ul>
+    </section>
   </div>
   <footer>
-    <p>&copy; 2025 Labyrinth Code Ltd · GoldMasr</p>
+    <p>&copy; 2026 Labyrinth Code Ltd · GoldMasr</p>
   </footer>
 </body>
 </html>
